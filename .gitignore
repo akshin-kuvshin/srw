@@ -1,1 +1,5 @@
-*.out
+# author: Danila "akshin_" Axyonov
+
+build/
+.vscode/
+compile_commands.json

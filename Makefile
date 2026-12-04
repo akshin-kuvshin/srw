@@ -15,7 +15,7 @@ DEPS := $(OBJECTS:.o=.d)
 COMPILER := clang++
 FLAGS := -std=c++14 -O2 -Wall -Wextra -Wpedantic
 FLAGS += -I$(INCLUDE_DIR) -I/usr/include/eigen3
-COMPILER_COMMANDS_FILE := compiler_commands.json
+COMPILE_COMMANDS_FILE := compile_commands.json
 
 all: $(TARGET)
 
@@ -33,6 +33,6 @@ run: $(TARGET)
 
 clean:
 	rm -rf $(BUILD_DIR)
-	rm -f $(COMPILER_COMMANDS_FILE)
+	rm -f $(COMPILE_COMMANDS_FILE)
 
 -include $(DEPS)

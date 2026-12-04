@@ -10,7 +10,7 @@ struct Problem {
     const Grid& grid;
     const double delta;
 
-    Problem(const Grid& grid, double delta) : grid(grid), delta(delta) {}
+    Problem(const Grid& grid, double delta);
 
     Eigen::VectorXd residual(const Eigen::VectorXd& theta) const;
 
